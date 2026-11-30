@@ -5,6 +5,8 @@
 <p align="center"><b>A file explorer for Windows that never freezes.</b><br>
 GPU-rendered, written in Rust, one small exe.</p>
 
+<p align="center"><b>English</b> · <a href="README.zh-CN.md">简体中文</a> </p>
+
 <p align="center"><img src="assets/preview.png" alt="Arke showing a folder with the preview pane open"></p>
 
 ## Why Arke
